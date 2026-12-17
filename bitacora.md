@@ -119,3 +119,15 @@ ListaEnlazada   | Secuencial | Historiales clínicos por mascota       | agregar
 RegistroClinico | Índice/Map | Asociación mascota -> ListaEnlazada    | registrar/obtener: O(1) promedio
 Cola            | FIFO       | Sala de espera (urgencias/generales)   | encolar/desencolar/verFrente: O(1)
 Pila            | LIFO       | Deshacer y rehacer en Editor           | apilar/desapilar/verTope: O(1)
+
+
+
+Diseño de funciones (MiniReto 9):
+
+contarServicios: caso base subcategorias vacío -> suma servicios.length; reducción -> cada subcategoría; combinació-> suma de subtotales.
+
+listarCatalogo: caso base sin subcategorías tras imprimir servicios; reducción -> nivel + 1; combinación -impresión jerárquica con sangría.
+
+profundidad: caso base sin subcategorías -> 1; reducción -> subcategorías; combinación -> 1 + max(profundidad(sub)).
+
+Error del descuento repetido (MiniReto 10): en Cirugías (Esterilización 280k + 350k = 630k; Limpieza dental 150k; total 780k), aplicar 10 % en cada llamada acumularía descuentos en cascada y daría un valor menor a 702.000 (780.000 * 0.9). La regla exige sumar todo y descontar una sola vez al final.
