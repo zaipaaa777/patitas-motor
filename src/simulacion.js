@@ -1,6 +1,6 @@
-const Recepcion = require("./Recepcion");
-const RegistroClinico = require("./RegistroClinico");
-const Editor = require("./Editor");
+const Recepcion = require("./dominio/Recepcion");
+const RegistroClinico = require("./dominio/RegistroClinico");
+const Editor = require("./dominio/Editor");
 
 function aMinutos(horaTexto) {
     const [h, m] = horaTexto.split(":").map(Number);

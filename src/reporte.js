@@ -1,4 +1,5 @@
-const RegistroClinico = require("./RegistroClinico");
+const RegistroClinico = require("./dominio/RegistroClinico");
+const ListaEnlazada = require("./estructuras/ListaEnlazada");
 
 const registro = new RegistroClinico();
 
@@ -49,7 +50,7 @@ for (const mascota of registro.listarMascotas()) {
 
     if (vacunasEncontradas > 0) {
         // Recorremos con buscar sobre una lista temporal enlazada invertida para respetar el criterio
-        const ListaEnlazada = require("./ListaEnlazada");
+        
         const invertida = new ListaEnlazada();
         historial.recorrer((atencion) => invertida.agregarAlInicio(atencion));
         ultimaVacunacion = invertida.buscar((atencion) => /vacun/i.test(atencion.motivo));

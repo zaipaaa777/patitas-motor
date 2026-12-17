@@ -1,4 +1,4 @@
-const ListaEnlazada = require("../src/ListaEnlazada");
+const ListaEnlazada = require("../src/estructuras/ListaEnlazada");
 
 function verificarEstado(titulo, lista, esperados) {
     const actual = lista.aArreglo();
